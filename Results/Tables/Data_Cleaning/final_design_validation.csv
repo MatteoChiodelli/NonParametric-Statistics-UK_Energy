@@ -1,0 +1,5 @@
+"design_cell","n_households","expected_profiles","observed_profiles","missing_profiles","coverage_pct","reconstructed_profiles","zero_profiles"
+"Std_2012",3135,576840,572708,4132,99.2836835170931,3118,1609
+"Std_2013",3135,576840,573594,3246,99.4372789681714,0,2549
+"ToU_2012",795,146280,145305,975,99.3334700574241,790,268
+"ToU_2013",795,146280,145475,805,99.4496855345912,0,357

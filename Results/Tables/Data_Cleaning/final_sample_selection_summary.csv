@@ -1,0 +1,12 @@
+"indicator","count"
+"Original households",5566
+"Initially eligible households",5509
+"Households excluded during initial cleaning",57
+"Households excluded during coverage selection",1579
+"Total excluded households",1636
+"Final analytical households",3930
+"Final Standard households",3135
+"Final ToU households",795
+"Cleaned daily profiles before selection",1865791
+"Daily profiles excluded during selection",428709
+"Final analytical daily profiles",1437082

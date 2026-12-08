@@ -1,0 +1,11 @@
+"indicator","count"
+"Retained daily profiles",1437082
+"Reconstructed profiles",3908
+"Originally complete profiles",1433174
+"Profiles containing zero intervals",62569
+"Entirely zero profiles",4783
+"Profiles with extreme daily totals",1387
+"Profiles with extreme daily peaks",1546
+"Profiles with either extreme flag",2669
+"Profiles suitable for normalisation",1432299
+"Households flagged for persistent zeros",11

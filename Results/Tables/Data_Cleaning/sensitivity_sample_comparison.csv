@@ -1,0 +1,6 @@
+"sample","expected_days_2012","expected_days_2013","n_households","n_standard","n_tou","profiles_2012","profiles_2013","common_with_primary","added_vs_primary","removed_vs_primary","total_profiles","retention_pct"
+"Primary",184,184,3930,3135,795,718013,719069,3930,0,0,1437082,71.3378108549646
+"Relaxed_coverage",184,184,3945,3144,801,720659,721739,3930,15,0,1442398,71.6100925757851
+"September_December",122,122,4239,3371,868,514106,514362,3922,317,8,1028468,76.9468143038664
+"October_December",92,92,4511,3589,922,412097,412606,3895,616,35,824703,81.8841895080777
+"Exclude_persistent_zeros",184,184,3919,3124,795,716003,717052,3919,0,11,1433055,71.1381375930296

@@ -1,0 +1,6 @@
+"criterion","n_households","retention_pct","excluded_at_step"
+"Initially eligible households",5509,100,0
+"At least one analytical profile",5505,99.9273915411145,4
+"Profiles available in both years",5286,95.9520784171356,219
+"Overall coverage requirement",3999,72.5903067707388,1287
+"Overall and monthly coverage requirements",3930,71.3378108549646,69

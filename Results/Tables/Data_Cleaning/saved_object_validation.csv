@@ -1,0 +1,6 @@
+"object","file_exists","non_empty_file","identical_after_loading"
+"household_final",TRUE,TRUE,TRUE
+"hh_final",TRUE,TRUE,TRUE
+"household_clean",TRUE,TRUE,TRUE
+"hh_clean",TRUE,TRUE,TRUE
+"cleaning_metadata",TRUE,TRUE,TRUE

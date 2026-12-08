@@ -1,0 +1,10 @@
+"dataset","n_rows","n_columns"
+"household_clean",5509,5
+"hh_clean",1865791,80
+"household_final",3930,17
+"hh_final",1437082,80
+"household_exclusion_log",1636,6
+"acorn_details_clean",826,20
+"tariff_clean",17520,16
+"calendar_clean",368,10
+"bank_holidays_clean",25,5
