@@ -9780,3 +9780,80 @@ print(cleaning_decision_log)
 #
 # The identified issues and proposed decisions
 # will guide the subsequent Data Cleaning stage.
+
+# ============================================================
+# 9. SAVE INTERMEDIATE OBJECTS
+# ============================================================
+
+# ------------------------------------------------------------
+# A. Create an intermediate data directory
+# ------------------------------------------------------------
+# Define the directory for intermediate objects
+intermediate_dir <- file.path(data_dir, "Intermediate")
+
+# Create the directory if it does not already exist
+if (!dir.exists(intermediate_dir)) {
+  dir.create(intermediate_dir, recursive = TRUE)
+}
+
+# ------------------------------------------------------------
+# B. Collect relevant intermediate objects
+# ------------------------------------------------------------
+# Store the objects required for the Data Cleaning stage
+data_understanding_objects <- list(
+  household_legend = household_legend,
+  acorn_details = acorn_details,
+  daily_consumption = daily_consumption,
+  hh_daily_quality = hh_daily_quality,
+  reconstruction_results = reconstruction_results,
+  candidate_samples = candidate_samples,
+  preferred_window = preferred_window,
+  overall_requirement = overall_requirement,
+  monthly_requirement = monthly_requirement,
+  valid_acorn_groups = valid_acorn_groups,
+  preferred_household_quality = preferred_household_quality,
+  preferred_high_zero_records = preferred_high_zero_records,
+  tariff_schedule = tariff_schedule,
+  bank_holidays = bank_holidays,
+  holiday_date_issues = holiday_date_issues,
+  cleaning_decision_log = cleaning_decision_log
+)
+
+# ------------------------------------------------------------
+# C. Save intermediate objects
+# ------------------------------------------------------------
+# Define the output file path
+intermediate_file <- file.path(
+  intermediate_dir,
+  "data_understanding.rds"
+)
+
+# Save the selected objects in a compressed RDS file
+saveRDS(
+  data_understanding_objects,
+  file = intermediate_file,
+  compress = TRUE
+)
+
+# ------------------------------------------------------------
+# D. Verify successful storage
+# ------------------------------------------------------------
+# Verify that the intermediate file exists
+stopifnot(file.exists(intermediate_file))
+
+# Inspect the file size in MiB
+file.info(intermediate_file)$size / 1024^2
+
+# Inspect the names of the saved objects
+names(data_understanding_objects)
+
+# Verify that the saved file can be read correctly
+stopifnot(
+  identical(
+    readRDS(intermediate_file),
+    data_understanding_objects
+  )
+)
+
+# Confirm successful storage and validation
+message("Intermediate objects successfully saved and validated.")
