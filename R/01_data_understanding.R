@@ -8874,7 +8874,7 @@ setdiff(study_years, holiday_years)
 #
 # The eight inconsistent dates will be corrected
 # during the Data Cleaning stage, following
-# documented external validation.
+# documented external validation that will be explicited.
 #
 # No additional holiday records will be introduced.
 #
