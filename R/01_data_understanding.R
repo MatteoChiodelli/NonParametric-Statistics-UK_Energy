@@ -1,8 +1,7 @@
 # ============================================================
-# SMART METERS IN LONDON
-# 01 - Data Understanding
+# NONPARAMETRIC STATISTICS - PROJECT ON THE ENERGY MARKET
+# 01. DATA UNDERSTANDING
 # ============================================================
-
 # This script explores the structure and characteristics of
 # the original datasets before performing data cleaning.
 #
