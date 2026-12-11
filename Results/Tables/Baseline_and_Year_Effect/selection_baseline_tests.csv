@@ -1,0 +1,7 @@
+"Tariff","Outcome","Role","Permutation_p_value","Permutation_adjusted_p","Permutation_reject","Mann_Whitney_p_value","Mann_Whitney_adjusted_p","Mann_Whitney_reject"
+"Std","mean_daily_consumption","Primary",0.0059,0.0118,TRUE,0.314572851469349,0.629145702938698,FALSE
+"Std","sd_daily_consumption","Secondary",1e-04,4e-04,TRUE,0.000345082379961097,0.00138032951984439,TRUE
+"Std","mean_daily_peak","Secondary",0.049,0.147,FALSE,0.0724793090018088,0.217437927005426,FALSE
+"ToU","mean_daily_consumption","Primary",0.2733,0.2733,FALSE,0.420057118020947,0.629145702938698,FALSE
+"ToU","sd_daily_consumption","Secondary",0.5628,0.5628,FALSE,0.195625578311828,0.391251156623656,FALSE
+"ToU","mean_daily_peak","Secondary",0.1915,0.383,FALSE,0.429681268304859,0.429681268304859,FALSE

@@ -1,0 +1,76 @@
+"File_type","File_name","File_path","Size_KB","Exists"
+"Statistical object","baseline_acorn_results.rds","Data/Analysis/Baseline_and_Year_Effect/baseline_acorn_results.rds",38.31,TRUE
+"Statistical object","baseline_scalar_results.rds","Data/Analysis/Baseline_and_Year_Effect/baseline_scalar_results.rds",759.7,TRUE
+"Statistical object","baseline_functional_results.rds","Data/Analysis/Baseline_and_Year_Effect/baseline_functional_results.rds",7068.66,TRUE
+"Statistical object","control_scalar_results.rds","Data/Analysis/Baseline_and_Year_Effect/control_scalar_results.rds",417.87,TRUE
+"Statistical object","control_functional_results.rds","Data/Analysis/Baseline_and_Year_Effect/control_functional_results.rds",14570.86,TRUE
+"Statistical object","placebo_results.rds","Data/Analysis/Baseline_and_Year_Effect/placebo_results.rds",7940.08,TRUE
+"Statistical object","selection_results.rds","Data/Analysis/Baseline_and_Year_Effect/selection_results.rds",1094.93,TRUE
+"Statistical object","baseline_inference_metadata.rds","Data/Analysis/Baseline_and_Year_Effect/baseline_inference_metadata.rds",45.15,TRUE
+"Summary table","inference_sample_summary.csv","Results/Tables/Baseline_and_Year_Effect/inference_sample_summary.csv",0.11,TRUE
+"Summary table","final_sample_summary.csv","Results/Tables/Baseline_and_Year_Effect/final_sample_summary.csv",0.17,TRUE
+"Summary table","baseline_acorn_counts.csv","Results/Tables/Baseline_and_Year_Effect/baseline_acorn_counts.csv",0.08,TRUE
+"Summary table","baseline_acorn_balance.csv","Results/Tables/Baseline_and_Year_Effect/baseline_acorn_balance.csv",0.49,TRUE
+"Summary table","baseline_acorn_tests.csv","Results/Tables/Baseline_and_Year_Effect/baseline_acorn_tests.csv",0.25,TRUE
+"Summary table","baseline_scalar_availability.csv","Results/Tables/Baseline_and_Year_Effect/baseline_scalar_availability.csv",0.32,TRUE
+"Summary table","baseline_scalar_descriptive.csv","Results/Tables/Baseline_and_Year_Effect/baseline_scalar_descriptive.csv",0.96,TRUE
+"Summary table","baseline_scalar_tests.csv","Results/Tables/Baseline_and_Year_Effect/baseline_scalar_tests.csv",1.02,TRUE
+"Summary table","baseline_scalar_effects.csv","Results/Tables/Baseline_and_Year_Effect/baseline_scalar_effects.csv",1.2,TRUE
+"Summary table","baseline_functional_availability.csv","Results/Tables/Baseline_and_Year_Effect/baseline_functional_availability.csv",0.08,TRUE
+"Summary table","baseline_functional_global.csv","Results/Tables/Baseline_and_Year_Effect/baseline_functional_global.csv",0.62,TRUE
+"Summary table","baseline_functional_local.csv","Results/Tables/Baseline_and_Year_Effect/baseline_functional_local.csv",9.07,TRUE
+"Summary table","baseline_functional_regions.csv","Results/Tables/Baseline_and_Year_Effect/baseline_functional_regions.csv",0.29,TRUE
+"Summary table","control_scalar_availability.csv","Results/Tables/Baseline_and_Year_Effect/control_scalar_availability.csv",0.29,TRUE
+"Summary table","control_scalar_descriptive.csv","Results/Tables/Baseline_and_Year_Effect/control_scalar_descriptive.csv",1.23,TRUE
+"Summary table","control_scalar_direction.csv","Results/Tables/Baseline_and_Year_Effect/control_scalar_direction.csv",0.8,TRUE
+"Summary table","control_scalar_tests.csv","Results/Tables/Baseline_and_Year_Effect/control_scalar_tests.csv",1.04,TRUE
+"Summary table","control_scalar_effects.csv","Results/Tables/Baseline_and_Year_Effect/control_scalar_effects.csv",1.54,TRUE
+"Summary table","control_functional_availability.csv","Results/Tables/Baseline_and_Year_Effect/control_functional_availability.csv",0.09,TRUE
+"Summary table","control_functional_global.csv","Results/Tables/Baseline_and_Year_Effect/control_functional_global.csv",0.68,TRUE
+"Summary table","control_functional_local.csv","Results/Tables/Baseline_and_Year_Effect/control_functional_local.csv",23.46,TRUE
+"Summary table","control_functional_regions.csv","Results/Tables/Baseline_and_Year_Effect/control_functional_regions.csv",1.06,TRUE
+"Summary table","control_functional_peak.csv","Results/Tables/Baseline_and_Year_Effect/control_functional_peak.csv",0.4,TRUE
+"Summary table","placebo_sample.csv","Results/Tables/Baseline_and_Year_Effect/placebo_sample.csv",0.13,TRUE
+"Summary table","placebo_monthly.csv","Results/Tables/Baseline_and_Year_Effect/placebo_monthly.csv",0.57,TRUE
+"Summary table","placebo_monthly_gap.csv","Results/Tables/Baseline_and_Year_Effect/placebo_monthly_gap.csv",0.7,TRUE
+"Summary table","placebo_scalar.csv","Results/Tables/Baseline_and_Year_Effect/placebo_scalar.csv",1.23,TRUE
+"Summary table","placebo_acorn.csv","Results/Tables/Baseline_and_Year_Effect/placebo_acorn.csv",0.61,TRUE
+"Summary table","placebo_standardisation.csv","Results/Tables/Baseline_and_Year_Effect/placebo_standardisation.csv",0.27,TRUE
+"Summary table","placebo_functional_global.csv","Results/Tables/Baseline_and_Year_Effect/placebo_functional_global.csv",0.43,TRUE
+"Summary table","placebo_functional_local.csv","Results/Tables/Baseline_and_Year_Effect/placebo_functional_local.csv",17.31,TRUE
+"Summary table","placebo_functional_regions.csv","Results/Tables/Baseline_and_Year_Effect/placebo_functional_regions.csv",0.51,TRUE
+"Summary table","selection_stages.csv","Results/Tables/Baseline_and_Year_Effect/selection_stages.csv",0.15,TRUE
+"Summary table","selection_exclusion_reasons.csv","Results/Tables/Baseline_and_Year_Effect/selection_exclusion_reasons.csv",0.29,TRUE
+"Summary table","selection_tariff.csv","Results/Tables/Baseline_and_Year_Effect/selection_tariff.csv",0.29,TRUE
+"Summary table","selection_association_tests.csv","Results/Tables/Baseline_and_Year_Effect/selection_association_tests.csv",0.31,TRUE
+"Summary table","selection_retention_effects.csv","Results/Tables/Baseline_and_Year_Effect/selection_retention_effects.csv",0.44,TRUE
+"Summary table","selection_acorn_retention.csv","Results/Tables/Baseline_and_Year_Effect/selection_acorn_retention.csv",0.2,TRUE
+"Summary table","selection_acorn_contrasts.csv","Results/Tables/Baseline_and_Year_Effect/selection_acorn_contrasts.csv",0.71,TRUE
+"Summary table","selection_standardisation.csv","Results/Tables/Baseline_and_Year_Effect/selection_standardisation.csv",0.27,TRUE
+"Summary table","selection_baseline_availability.csv","Results/Tables/Baseline_and_Year_Effect/selection_baseline_availability.csv",0.25,TRUE
+"Summary table","selection_baseline_descriptive.csv","Results/Tables/Baseline_and_Year_Effect/selection_baseline_descriptive.csv",0.86,TRUE
+"Summary table","selection_baseline_tests.csv","Results/Tables/Baseline_and_Year_Effect/selection_baseline_tests.csv",0.75,TRUE
+"Summary table","selection_baseline_effects.csv","Results/Tables/Baseline_and_Year_Effect/selection_baseline_effects.csv",0.86,TRUE
+"Summary table","selection_validation.csv","Results/Tables/Baseline_and_Year_Effect/selection_validation.csv",0.27,TRUE
+"Summary table","scalar_functional_validation.csv","Results/Tables/Baseline_and_Year_Effect/scalar_functional_validation.csv",0.44,TRUE
+"Summary table","estimate_validation.csv","Results/Tables/Baseline_and_Year_Effect/estimate_validation.csv",0.31,TRUE
+"Figure","baseline_absolute_functional_inference.png","Results/Figures/Baseline_and_Year_Effect/baseline_absolute_functional_inference.png",496.97,TRUE
+"Figure","baseline_acorn_balance.png","Results/Figures/Baseline_and_Year_Effect/baseline_acorn_balance.png",80.61,TRUE
+"Figure","baseline_normalised_functional_inference.png","Results/Figures/Baseline_and_Year_Effect/baseline_normalised_functional_inference.png",533.24,TRUE
+"Figure","baseline_primary_bootstrap.png","Results/Figures/Baseline_and_Year_Effect/baseline_primary_bootstrap.png",102.03,TRUE
+"Figure","baseline_primary_permutation.png","Results/Figures/Baseline_and_Year_Effect/baseline_primary_permutation.png",103.28,TRUE
+"Figure","baseline_scalar_balance.png","Results/Figures/Baseline_and_Year_Effect/baseline_scalar_balance.png",138.6,TRUE
+"Figure","control_functional_bootstrap_bands.png","Results/Figures/Baseline_and_Year_Effect/control_functional_bootstrap_bands.png",469.21,TRUE
+"Figure","control_functional_mean_profiles.png","Results/Figures/Baseline_and_Year_Effect/control_functional_mean_profiles.png",391.82,TRUE
+"Figure","control_functional_pvalues.png","Results/Figures/Baseline_and_Year_Effect/control_functional_pvalues.png",338.97,TRUE
+"Figure","control_functional_significant_regions.png","Results/Figures/Baseline_and_Year_Effect/control_functional_significant_regions.png",218.16,TRUE
+"Figure","control_primary_paired_inference.png","Results/Figures/Baseline_and_Year_Effect/control_primary_paired_inference.png",314.15,TRUE
+"Figure","control_relative_mean_changes.png","Results/Figures/Baseline_and_Year_Effect/control_relative_mean_changes.png",189.68,TRUE
+"Figure","control_scalar_change_direction.png","Results/Figures/Baseline_and_Year_Effect/control_scalar_change_direction.png",187.54,TRUE
+"Figure","placebo_absolute_functional.png","Results/Figures/Baseline_and_Year_Effect/placebo_absolute_functional.png",337.5,TRUE
+"Figure","placebo_monthly_trends.png","Results/Figures/Baseline_and_Year_Effect/placebo_monthly_trends.png",348.88,TRUE
+"Figure","placebo_normalised_functional.png","Results/Figures/Baseline_and_Year_Effect/placebo_normalised_functional.png",359.18,TRUE
+"Figure","placebo_scalar_estimates.png","Results/Figures/Baseline_and_Year_Effect/placebo_scalar_estimates.png",139.93,TRUE
+"Figure","selection_acorn_retention.png","Results/Figures/Baseline_and_Year_Effect/selection_acorn_retention.png",178.02,TRUE
+"Figure","selection_baseline_balance.png","Results/Figures/Baseline_and_Year_Effect/selection_baseline_balance.png",179.35,TRUE
+"Figure","selection_retention_contrasts.png","Results/Figures/Baseline_and_Year_Effect/selection_retention_contrasts.png",173.83,TRUE

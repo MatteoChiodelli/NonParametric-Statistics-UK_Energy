@@ -1,0 +1,3 @@
+"Profile","N_Std","N_ToU","Squared_L2","Maximum_absolute_placebo","Time_maximum_placebo","Signed_placebo_at_maximum","N_pointwise_exclusions","N_simultaneous_exclusions","Global_band_reject","Simultaneous_critical_value"
+"Absolute",2999,760,0.0020535204701753,0.0257123595089335,1.5,-0.0257123595089335,11,6,TRUE,3.0138556379073
+"Normalised",2998,760,0.0449526991725706,0.110818512404746,7,-0.110818512404746,12,4,TRUE,3.28445723077653

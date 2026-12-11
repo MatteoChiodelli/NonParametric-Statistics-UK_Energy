@@ -1,0 +1,3 @@
+"Association","Pearson_statistic","Permutation_p_value","Asymptotic_p_value","Cramers_V","Adjusted_p_value","Permutation_reject"
+"Tariff - Retention",0.0547608760494005,0.826,0.814976890274842,0.00315281731835381,0.826,FALSE
+"ACORN - Retention",27.803827712222,1e-04,9.1722424178029e-07,0.0710421192198911,2e-04,TRUE

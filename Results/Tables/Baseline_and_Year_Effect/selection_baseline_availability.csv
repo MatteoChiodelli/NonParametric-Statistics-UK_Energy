@@ -1,0 +1,5 @@
+"Tariff","Status","N_total","N_baseline_available","N_baseline_unavailable","Availability_percentage"
+"Std","Excluded",1264,328,936,25.9493670886076
+"Std","Retained",3135,3135,0,100
+"ToU","Excluded",315,73,242,23.1746031746032
+"ToU","Retained",795,795,0,100

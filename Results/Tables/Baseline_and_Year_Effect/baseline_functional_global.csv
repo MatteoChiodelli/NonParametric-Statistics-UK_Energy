@@ -1,0 +1,3 @@
+"Profile","N_Std","N_ToU","Squared_L2","L2_distance","RMS_difference","Mean_absolute_difference","Maximum_absolute_difference","Maximum_difference_time","Total_difference","Extreme_permutations","Global_p_value","Global_reject","Tested_intervals","Unadjusted_significant_positions","IWT_significant_positions"
+"Absolute",3135,795,0.00480092517961061,0.0692887088897651,0.0141434984763474,0.0120604741221196,0.0408073886886758,0.5,-0.578902757861739,153,0.0154,TRUE,1176,15,4
+"Normalised",3134,795,0.119254021290858,0.345331755404652,0.070490549393417,0.0566520167368641,0.206065289117005,0.5,-5.32907051820075e-15,2,3e-04,TRUE,1176,20,11

@@ -1,0 +1,8 @@
+"Outcome","N_total","N_valid","N_missing"
+"mean_daily_consumption",3135,3135,0
+"median_daily_consumption",3135,3135,0
+"sd_daily_consumption",3135,3135,0
+"iqr_daily_consumption",3135,3135,0
+"mean_daily_peak",3135,3135,0
+"mean_peak_to_total_ratio",3135,3134,1
+"evening_peak_energy",3135,3135,0

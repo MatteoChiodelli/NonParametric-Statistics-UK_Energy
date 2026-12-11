@@ -1,0 +1,8 @@
+"Outcome","Role","Permutation_statistic","Extreme_permutations","Permutation_p_value","Permutation_adjusted_p","Permutation_reject","Mann_Whitney_p_value","Mann_Whitney_adjusted_p","Mann_Whitney_reject"
+"mean_daily_consumption","Primary",0.578902757861737,322,0.0323,0.0323,TRUE,0.0685553699398141,0.0685553699398141,FALSE
+"median_daily_consumption","Secondary",0.53267155359875,349,0.035,0.175,FALSE,0.0927223426757336,0.556334056054401,FALSE
+"sd_daily_consumption","Secondary",0.207896086090011,1150,0.1151,0.4604,FALSE,0.157278787518685,0.786393937593427,FALSE
+"iqr_daily_consumption","Secondary",0.274167085847101,1656,0.1657,0.4971,FALSE,0.171915704400946,0.786393937593427,FALSE
+"mean_daily_peak","Secondary",0.0453459387559814,159,0.016,0.096,FALSE,0.17648006062711,0.786393937593427,FALSE
+"mean_peak_to_total_ratio","Secondary",0.105596241451185,5100,0.5101,0.5101,FALSE,0.169118210086577,0.786393937593427,FALSE
+"evening_peak_energy","Secondary",0.0590919745071847,2245,0.2246,0.4971,FALSE,0.404030326367988,0.786393937593427,FALSE

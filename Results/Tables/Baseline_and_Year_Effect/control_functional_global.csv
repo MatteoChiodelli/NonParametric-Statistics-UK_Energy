@@ -1,0 +1,3 @@
+"Profile","N_pairs","Squared_L2_statistic","L2_distance","RMS_change","Mean_absolute_change","Maximum_absolute_change","Time_maximum_change","Signed_change_at_maximum","Extreme_permutations","Global_p_value","Global_reject","N_pointwise_rejections","N_IWT_rejections","N_pointwise_CI_exclusions","N_simultaneous_exclusions","Simultaneous_critical_value"
+"Absolute",3135,0.00156692195169154,0.039584364990379,0.0080801246682099,0.00729243170667607,0.0218322578110124,0,0.0218322578110124,0,1e-04,TRUE,45,44,45,43,3.03316222013224
+"Normalised",3134,0.0235836508872159,0.153569693908713,0.0313472825026455,0.0153542047803883,0.193437667469998,0,0.193437667469998,0,1e-04,TRUE,14,5,11,1,3.56919184940395
