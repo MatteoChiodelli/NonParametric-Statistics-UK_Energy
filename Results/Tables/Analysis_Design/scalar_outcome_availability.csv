@@ -1,0 +1,8 @@
+"Outcome","Valid_baseline","Valid_intervention","Valid_changes","Missing_baseline","Missing_intervention","Missing_changes"
+"mean_daily_consumption",3930,3930,3930,0,0,0
+"median_daily_consumption",3930,3930,3930,0,0,0
+"sd_daily_consumption",3930,3930,3930,0,0,0
+"iqr_daily_consumption",3930,3930,3930,0,0,0
+"mean_daily_peak",3930,3930,3930,0,0,0
+"mean_peak_to_total_ratio",3929,3930,3929,1,0,1
+"evening_peak_energy",3930,3930,3930,0,0,0

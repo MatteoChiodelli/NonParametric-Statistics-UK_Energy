@@ -1,0 +1,10 @@
+"Feature","Valid","Missing","Missing_percentage"
+"mean_daily_consumption",3930,0,0
+"median_daily_consumption",3930,0,0
+"sd_daily_consumption",3930,0,0
+"iqr_daily_consumption",3930,0,0
+"mean_daily_peak",3930,0,0
+"mean_peak_to_total_ratio",3929,1,0.0254452926208651
+"weekday_mean_consumption",3930,0,0
+"weekend_mean_consumption",3930,0,0
+"weekend_consumption_difference",3930,0,0
