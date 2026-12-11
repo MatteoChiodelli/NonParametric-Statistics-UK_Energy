@@ -1,5 +1,5 @@
 # ============================================================
-# NONPARAMETRIC STATISTICS - TEAM PROJECT
+# NONPARAMETRIC STATISTICS - PROJECT ON THE ENERGY MARKET
 # 06. ANALYSIS DESIGN
 # ============================================================
 # Objective:
