@@ -1,5 +1,6 @@
 # ============================================================
-# DATA CLEANING
+# NONPARAMETRIC STATISTICS - PROJECT ON THE ENERGY MARKET
+# 02. DATA CLEANING
 # ============================================================
 # This script implements the cleaning strategies
 # identified during the Data Understanding stage.
