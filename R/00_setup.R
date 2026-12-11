@@ -1,6 +1,6 @@
 # ============================================================
-# SMART METERS IN LONDON
-# 00 - Project setup
+# NONPARAMETRIC STATISTICS - PROJECT ON THE ENERGY MARKET
+# 00. SETUP
 # ============================================================
 # This script initializes the project environment and defines
 # the general settings required for the subsequent analyses.
