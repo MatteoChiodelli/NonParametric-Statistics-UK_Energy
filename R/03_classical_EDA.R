@@ -1,5 +1,6 @@
 # ============================================================
-# CLASSICAL EXPLORATORY DATA ANALYSIS
+# NONPARAMETRIC STATISTICS - PROJECT ON THE ENERGY MARKET
+# 03. CLASSICAL EDA
 # ============================================================
 
 # ============================================================
